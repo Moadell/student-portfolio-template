@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Change these values to give the entire portfolio your own look. */
+@theme {
+  --color-ink: #263238;
+  --color-muted: #59676c;
+  --color-accent: #087c78;
+  --color-accent-light: #88d9cf;
+  --color-paper: #ffffff;
+  --color-soft: #edf1f0;
+  --color-dark: #202a2d;
+  --color-darker: #172124;
+  --color-light-text: #e1e9e7;
+  --font-sans: "Trebuchet MS", Arial, sans-serif;
+  --font-display: Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

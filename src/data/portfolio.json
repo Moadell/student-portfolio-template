@@ -1,0 +1,56 @@
+{
+  "profile": {
+    "name": "Your Name",
+    "role": "Student · Creator · Problem solver",
+    "tagline": "A short introduction about who you are and what you love to create.",
+    "bio": "Write a little about yourself, your interests, and what you are learning. This is a great place to share what motivates you and what you hope to do next.",
+    "photo": "images/placeholder-profile.svg",
+    "photoAlt": "Placeholder profile illustration; replace with your own photo",
+    "address": "Your City, Your Country",
+    "phone": "+00 000 000 0000",
+    "email": "you@example.com",
+    "contactMessage": "Have a question or want to work together? Say hello.",
+    "cv": "https://example.com/your-resume.pdf"
+  },
+  "social": [
+    { "label": "GitHub", "url": "https://github.com/your-username" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/your-username/" }
+  ],
+  "projects": [
+    {
+      "title": "Your first project",
+      "description": "Describe what you built, who it helps, and what you learned along the way.",
+      "image": "images/placeholder-project.svg",
+      "imageAlt": "Placeholder illustration for your first project",
+      "tech": ["HTML", "CSS", "JavaScript"],
+      "demo": "https://example.com/your-project",
+      "code": "https://github.com/your-username/your-project"
+    },
+    {
+      "title": "Your next project",
+      "description": "Share another project here. Explain the problem and how you approached it.",
+      "image": "images/placeholder-project.svg",
+      "imageAlt": "Placeholder illustration for your next project",
+      "tech": ["React", "Tailwind CSS"],
+      "demo": "https://example.com/your-next-project",
+      "code": "https://github.com/your-username/your-next-project"
+    }
+  ],
+  "skills": ["Your first skill", "Your second skill", "Your third skill"],
+  "work": [
+    {
+      "organization": "Your organization",
+      "title": "Your role",
+      "period": "Start date – End date",
+      "description": "Describe your responsibilities and what you accomplished. Volunteer work and student activities count too."
+    }
+  ],
+  "education": [
+    {
+      "organization": "Your school or university",
+      "title": "Your course or qualification",
+      "period": "Start year – End year",
+      "description": "Add relevant coursework, achievements, or anything else you would like to share."
+    }
+  ]
+}
